@@ -1,0 +1,13 @@
+erreur est apparu beaucoup de fois 
+
+DLL failed :  
+j'ai installée "Dependencies_x64_Release" 
+jexecute lapplication dependenciesGui  qui maide a trouver ou exectement le DLL manquant 
+je choisit opencv exe 
+lerreur MFplat est manquante 
+jauvre parametre -- application faculattive -- ajouter --- media feature pack -- installer  -- redemarer le pc
+j'ai instaler du site ofiiciel aussi :  "Microsoft-Windows-MediaFeaturePack-OOB-Package"
+"Microsoft-Windows-MediaFeaturePack-OOB-Package_x64"
+je les execute et je redemare le pc 
+j' installe opencv_contribut-python 
+redemarage de pc 
